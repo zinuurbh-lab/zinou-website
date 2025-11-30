@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+	<head>
+		<title>youtube.com Clone</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+		<link rel="stylesheet" type="text/css" href="video.css">
+		<link rel="stylesheet" type="text/css" href="general.css">
+		<link rel="stylesheet" type="text/css" href="header.css">
+		<link rel="stylesheet" type="text/css" href="side-bar.css">
+		
+	</head>
+	<body>
+		<!-- put position absolute insdie position relative -->
+		<header class="header">
+			<div class="left-section">
+				<img class="menu" src="icons/hamburger-menu.svg">
+				<img class="youtube" src="icons/youtube-logo.svg">
+			</div>
+			<div class="middle-section">
+					<input class="search-box" type="text" name="YouTube" placeholder="Search">
+					<button class="search-button"><img class="search-icon"  src="icons/search.svg">
+						<div class="tooltip">Search</div>
+					</button>
+					<button class="voice-button"><img class="voice-icon" src="icons/voice-search-icon.svg">
+						<div class="tooltip">Search with your voice</div>
+					</button>
+			</div>
+			<div class="right-section">
+				<div class="upload-icon-container">
+					<img class="upload-icon" src="icons/upload.svg">
+					<div class="tooltip">Create</div>
+				</div>
+				<div class="youtube-apps-icon-container">
+					<img class="youtube-apps-icon" src="icons/youtube-apps.svg">
+					<div class="tooltip">Youtube apps</div>
+				</div>
+				<div class="notifications-icon-container">
+					<img class="notification-icon" src="icons/notifications.svg">
+					<div class="notifications-count">3</div>
+					<div class="tooltip">Notification</div>
+				</div>
+				<img class="my-channel-icon" src="icons/my-channel.jpeg">
+			</div>
+		</header>
+		<nav class="side-bar">
+			<button class="link-buttons" >
+				<img class="link-icons" src="icons/home.svg">
+				<h6 class="link-names">Home</h6>
+			</button>
+			<button class="link-buttons">
+				<img class="link-icons" src="icons/explore.svg">
+				<h6 class="link-names">Explore</h6>
+			</button>
+			<button class="link-buttons">
+				<img class="link-icons" src="icons/subscriptions.svg">
+				<h6 class="link-names">Subscriptions</h6>
+			</button>
+			<button class="link-buttons">
+				<img class="link-icons" src="icons/originals.svg">
+				<h6 class="link-names">Originals</h6>
+			</button>
+			<button class="link-buttons">
+				<img class="link-icons" src="icons/youtube-music.svg">
+				<h6 class="link-names">Youtube Musix</h6>
+			</button>
+			<button class="link-buttons">
+				<img class="link-icons" src="icons/library.svg">
+				<h6 class="link-names">Library</h6>
+			</button>
+
+		</nav>
+		<main>
+		<section class="video-grid">
+			<div class="video-preview">
+				<div class="thumbnail-row">
+					<img class="thumbnail" src="thumbnails/thumbnail-1.webp">
+					<div class="thumbnail-time">14:20</div>
+				</div>
+				<div class="video-info-grid">
+					<div class="channel-picture">
+						<img class="profile-picture" src="channels/channel-1.jpeg">
+					</div>
+					<div class="video-info">
+						<p class="video-title">	
+									Talking Tech and AI with Google CEO Sundar Pichai!
+						</p>
+						<p class="video-author">
+							Marques Brownlee
+						</p>
+						<p class="video-stats">
+							3.4M views · 6 months ago
+						</p>
+					</div>
+				</div>
+			</div>
+			
+			
+		<!-- img and input is inline block element
+		they take space they neeed to -->
+		<!-- inline element like <strong> -->
+		<!-- p here is block element 
+			they take the entire space-->
+			
+		
+		<div class="video-preview">
+			<div class="thumbnail-row">
+				<img class="thumbnail" src="thumbnails/thumbnail-2.webp">
+				<div class="thumbnail-time">8:22</div>
+			</div>
+			<div class="video-info-grid">
+				<div class="channel-picture">
+					<img class="profile-picture" src="channels/channel-2.jpeg">
+				</div>
+				<div class="video-info">
+					<p class="video-title">
+				Try Not To Laugh Challenge #9
+			</p>
+			<p class="video-author">
+				Markiplier
+			</p>
+			<p class="video-stats">
+				19M views · 4 years ago
+			</p>
+				</div>
+			</div>
+		</div>
+
+		<div class="video-preview">
+			<div class="thumbnail-row">
+				<img class="thumbnail" src="thumbnails/thumbnail-3.webp">
+				<div class="thumbnail-time">9:13</div>
+			</div>
+			<div class="video-info-grid">
+				<div class="channel-picture">
+					<img class="profile-picture" src="channels/channel-3.jpeg">
+				</div >
+				<div class="video-info">
+					<p class="video-title">
+				Crazy Tik Toks Taken Moments Before DISASTER
+			</p>
+			<p class="video-author">
+				SSSniperWolf
+			</p>
+			<p class="video-stats">
+				12M views · 1 year ago
+			</p>
+				</div>
+			</div>
+		</div>
+		<div class="video-preview">
+				<div class="thumbnail-row">
+					<img class="thumbnail" src="thumbnails/thumbnail-4.webp">
+				</div>
+				<div class="video-info-grid">
+					<div class="channel-picture">
+						<img class="profile-picture" src="channels/channel-1.jpeg">
+					</div>
+					<div class="video-info">
+						<p class="video-title">	
+									Talking Tech and AI with Google CEO Sundar Pichai!
+						</p>
+						<p class="video-author">
+							Marques Brownlee
+						</p>
+						<p class="video-stats">
+							3.4M views · 6 months ago
+						</p>
+					</div>
+				</div>
+			</div>
+
+		<div class="video-preview">
+			<div class="thumbnail-row">
+				<img class="thumbnail" src="thumbnails/thumbnail-5.webp">
+			</div>
+			<div class="video-info-grid">
+				<div class="channel-picture">
+					<img class="profile-picture" src="channels/channel-2.jpeg">
+				</div>
+				<div class="video-info">
+					<p class="video-title">
+				Try Not To Laugh Challenge #9
+			</p>
+			<p class="video-author">
+				Markiplier
+			</p>
+			<p class="video-stats">
+				19M views · 4 years ago
+			</p>
+				</div>
+			</div>
+		</div>
+
+		<div class="video-preview">
+			<div class="thumbnail-row">
+				<img class="thumbnail" src="thumbnails/thumbnail-7.webp">
+			</div>
+			<div class="video-info-grid">
+				<div class="channel-picture">
+					<img class="profile-picture" src="channels/channel-3.jpeg">
+				</div >
+				<div class="video-info">
+					<p class="video-title">
+				Crazy Tik Toks Taken Moments Before DISASTER
+			</p>
+			<p class="video-author">
+				SSSniperWolf
+			</p>
+			<p class="video-stats">
+				12M views · 1 year ago
+			</p>
+				</div>
+			</div>
+		</div>
+		</section>
+		</main>
+	</body>
+</html>

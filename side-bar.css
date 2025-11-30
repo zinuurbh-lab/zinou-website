@@ -1,0 +1,35 @@
+.side-bar{
+	width: 70px;
+	position: fixed;
+	top:56px;
+	left:0px;
+	bottom:0px;
+	padding-top: 4px;
+	background-color: white;
+	z-index: 200;
+}
+.link-buttons{
+	width: 70px;
+	height: 74px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	border-radius: 3px;
+	border:none;
+	background-color: white;
+	cursor: pointer;
+}
+.link-buttons:hover{
+	background-color: rgb(238 238 238);
+}
+.link-icons{
+	height: 25px;
+	margin-top: 10px;
+	margin-buttom: 0px;
+}
+.link-names{
+	font-size: 10px;
+	font-weight: 300;
+	margin-top: 5px;
+	
+}

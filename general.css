@@ -1,0 +1,11 @@
+p{
+				margin-top:0;
+				margin-bottom:0;
+			}
+body{
+	font-family: Roboto, Arial;
+	margin:0px;
+	padding-top: 76px;
+	padding-left: 90px;
+	box-shadow: inset 90px 76px 100px rgb(248 248 248);
+}
